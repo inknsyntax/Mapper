@@ -1,0 +1,19 @@
+{
+  "name": "mapper",
+  "version": "1.0.0",
+  "description": "A map-based website to pick a starting point and find the nearest places by category (stores, gas stations, restaurants, shopping, fast food, and more), with travel time by mode.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1"
+  }
+}
